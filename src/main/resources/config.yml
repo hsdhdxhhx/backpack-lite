@@ -1,0 +1,14 @@
+# Number of rows in the backpack GUI (1-6, where 1 row = 9 slots)
+rows: 3
+
+# GUI title format (MiniMessage). Placeholder: <player>
+title: "<dark_gray>Backpack - <player></dark_gray>"
+
+# Plugin messages (MiniMessage)
+messages:
+  prefix: "<gray>[<gold>BackpackLite</gold>]</gray> "
+  no-permission: "<red>You do not have permission to do that.</red>"
+  players-only: "<red>This command can only be used by players.</red>"
+  player-not-found: "<red>Player <white><target></white> has not joined this server before.</red>"
+  reloaded: "<green>Configuration reloaded.</green>"
+  usage: "<yellow>Usage: /backpack [reload|<player>]</yellow>"

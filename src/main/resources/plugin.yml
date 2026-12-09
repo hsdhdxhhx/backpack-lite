@@ -1,0 +1,25 @@
+name: BackpackLite
+version: 1.0.0
+main: io.github.hsdhdxhhx.backpacklite.BackpackLitePlugin
+api-version: '26.1'
+author: hsdhdxhhx
+description: Portable per-player backpack with configurable rows, YAML storage, and admin inspection.
+
+commands:
+  backpack:
+    description: Open your portable backpack or manage backpacks.
+    aliases:
+      - bp
+    usage: /<command> [reload|<player>]
+    permission: backpacklite.use
+
+permissions:
+  backpacklite.use:
+    description: Allows opening your own portable backpack.
+    default: true
+  backpacklite.admin:
+    description: Allows viewing and editing another player's backpack.
+    default: op
+  backpacklite.reload:
+    description: Allows reloading the BackpackLite configuration.
+    default: op

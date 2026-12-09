@@ -1,0 +1,25 @@
+{
+  "title": "BackpackLite",
+  "slug_candidates": [
+    "backpack-lite",
+    "backpack-lite-paper",
+    "backpack-lite-lite"
+  ],
+  "summary": "Lightweight portable backpack plugin with configurable rows, YAML storage, and admin inspection.",
+  "categories": [
+    "utility",
+    "storage"
+  ],
+  "game_versions": [
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+  ],
+  "source_url": "https://github.com/hsdhdxhhx/backpack-lite",
+  "issues_url": "https://github.com/hsdhdxhhx/backpack-lite/issues",
+  "jar_filename": "BackpackLite-1.0.0.jar",
+  "version": "1.0.0"
+}
